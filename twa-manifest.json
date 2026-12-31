@@ -1,0 +1,38 @@
+{
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "backgroundColor": "#ffffff",
+  "display": "standalone",
+  "enableNotifications": false,
+  "enableSiteSettingsShortcut": true,
+  "fallbackType": "customtabs",
+  "features": {},
+  "fullScopeUrl": "https://3bot.dev/objectives/",
+  "generatorApp": "bubblewrap-cli",
+  "host": "3bot.dev",
+  "iconUrl": "https://3bot.dev/icons/goals-512.png",
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "launcherName": "أهداف",
+  "maskableIconUrl": "https://3bot.dev/icons/goals-512.png",
+  "minSdkVersion": 24,
+  "name": "أهداف",
+  "navigationColor": "#F97316",
+  "navigationColorDark": "#07112E",
+  "orientation": "portrait",
+  "packageId": "dev.threebot.goals",
+  "shortcuts": [],
+  "signingKey": {
+    "alias": "goals",
+    "path": "./android.keystore"
+  },
+  "splashScreenFadeOutDuration": 300,
+  "startUrl": "/objectives/",
+  "themeColor": "#F97316",
+  "themeColorDark": "#07112E",
+  "webManifestUrl": "https://3bot.dev/objectives/manifest.webmanifest"
+}
